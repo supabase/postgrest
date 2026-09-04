@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. From versio
 
 ## Unreleased
 
+### Changes
+
+- Fix decrement pool waiting before tx execution by @mkleczek, @diogob in #5413
+
 ## [17.2] - 2026-12-02
 
 ### Changes
