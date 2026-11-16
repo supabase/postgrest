@@ -9,13 +9,18 @@ All notable changes to this project will be documented in this file. From versio
 - Fix pool capacity leak by @diogob in #5416, #5420
 - Add pool contention time metric by @diogob in #5377
 - Speed up cases where there is no connection pool contention by avoiding a timer creation by @diogob in #5409
-- Reuse the most recently used pool connection so surplus ones are released after `db-pool-max-idletime` by @mkleczek in #5337
-- Raise the soft limit on open file descriptors to the hard limit on startup by @mkleczek
-- Add `pgrst_schema_cache_last_reload_successful` metric to `/metrics` endpoint by @taimoorzaeem in #4971
 - Improve JWT verification for the EcDSA algorithms by @steve-chavez, @taimoorzaeem in #5403, #5428
   + `ES256` is ~9x faster, `ES384` and `ES512` are ~7.5x faster according to our benchmarks.
 - Fix leaking of table names by removing `hint` from `PGRST205` error by @taimoorzaeem in #5408
 - Fix transaction staying aborted on COMMIT failure by @steve-chavez in #5391
+
+## [17.1] - 2026-11-16
+
+### Changes
+
+- Reuse the most recently used pool connection so surplus ones are released after `db-pool-max-idletime` by @mkleczek in #5337
+- Raise the soft limit on open file descriptors to the hard limit on startup by @mkleczek
+- Add `pgrst_schema_cache_last_reload_successful` metric to `/metrics` endpoint by @taimoorzaeem in #4971
 - Fix no JSON response on Warp Internal Server Error by @taimoorzaeem in #5363
 - Improve JWT verification for the ES256 algorithm, ~x9 faster and reduces time by ~89% according to our benchmarks by @steve-chavez in #5403
 - Reimplement legacy JSPath DSL syntax for `jwt-role-claim-key` config by @taimoorzaeem, @laurenceisla in #5165
