@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file. From versio
 
 ## Unreleased
 
+## [17.2] - 2026-12-02
+
 ### Changes
 
 - Fix pool capacity leak by @diogob in #5416, #5420
