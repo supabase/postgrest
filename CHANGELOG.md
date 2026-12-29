@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. From versio
 
 ### Changes
 
+- Fix error when filtering a table-valued function on an embedded column by @taimoorzaeem in #5502
 - Fix `Prefer` headers in transaction variables not matching the preferences actually accepted for the request by @diogob in #5464
 - Fix decrement pool waiting before tx execution by @mkleczek, @diogob in #5413
 
