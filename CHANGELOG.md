@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file. From versio
 
 ## Unreleased
 
+## [17.3] - 2026-12-31
+
 ### Changes
 
 - Fix error when filtering a table-valued function on an embedded column by @taimoorzaeem in #5502
